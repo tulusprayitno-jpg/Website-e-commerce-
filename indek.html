@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung D'ALLEA</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: #fff7e6;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff9a00, #ff4d6d);
+      padding: 32px 20px;
+      text-align: center;
+      color: #fff;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 34px;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #ff6f00;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+
+    .menu-item {
+      text-align: center;
+      background: #fff0d9;
+      border-radius: 16px;
+      padding: 15px;
+    }
+
+    .menu-item img {
+      width: 100%;
+      max-width: 220px;
+      border-radius: 14px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-weight: 700;
+      color: #e63946;
+      font-size: 18px;
+    }
+
+    .info {
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 18px;
+      background: #25D366;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 16px;
+      font-weight: 700;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #1ebe5d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Warung D'ALLEA</h1>
+  <p>Aneka Minuman & Jajanan Favorit 🍹🍢</p>
+</header>
+
+<section>
+
+  <div class="card">
+    <h2>Tentang Kami</h2>
+    <p class="info">
+      Warung <strong>D'ALLEA</strong> menyediakan aneka minuman segar Pop Ice,
+      tempura renyah, dan jajanan favorit <em>cibul-bul</em>.
+      Cocok untuk anak-anak hingga dewasa dengan harga ramah kantong.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Menu Favorit 😋</h2>
+    <div class="menu">
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1585238342028-4bbc1c0a16c8" alt="Pop Ice">
+        <h3>🥤 Aneka Minuman Pop Ice</h3>
+        <p class="price">Rp 3.000</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1604909052743-94e838986d24" alt="Tempura">
+        <h3>🍢 Aneka Tempura (3 pcs)</h3>
+        <p class="price">Rp 2.000</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1623650702191-3d3477bb8c14" alt="Cibul Bul">
+        <h3>🧆 Cibul-bul</h3>
+        <p class="price">Rp 1.000</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Informasi</h2>
+    <p class="info">
+      🕘 <strong>Jam Buka:</strong> 09.00 – 17.00 WIB<br>
+      📍 <strong>Lokasi:</strong> Depan rumah pak kardino gayam rt39
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Pesan Sekarang</h2>
+    <p class="info">Klik tombol di bawah untuk memesan lewat WhatsApp</p>
+    <a class="btn" href="https://wa.me/62895414395443?text=Halo%20Warung%20D'ALLEA%0ASaya%20ingin%20memesan:%0A- Pop Ice (___ cup)%0A- Tempura (___ porsi)%0A- Cibul-bul (___ pcs)" target="_blank">
+      📲 Pesan via WhatsApp
+    </a>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Warung D'ALLEA • Jajanan Enak & Segar
+</footer>
+
+</body>
+</html>
